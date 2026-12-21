@@ -15,7 +15,7 @@
 
 <h2>🌱 Actualmente estoy aprendiendo</h2>
 <ul>
-  <li>Programación avanzada en Python</li>
+  <li>Programación basica en Python</li>
   <li>Desarrollo Web</li>
 </ul>
 

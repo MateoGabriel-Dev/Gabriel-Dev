@@ -64,10 +64,6 @@
     <td><a href="https://www.linkedin.com/in/mateo-gabriel-ducasse-nu%C3%B1ez/" target="_blank">LinkedIn</a></td>
   </tr>
   <tr>
-    <td><strong>Instagram</strong></td>
-    <td><a href="https://www.instagram.com/mateogabriel.257/" target="_blank">@mateogabriel.257</a></td>
-  </tr>
-  <tr>
     <td><strong>Portfolio</strong></td>
     <td><a href="#">Próximamente</a></td>
   </tr>
